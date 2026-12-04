@@ -59,7 +59,7 @@ const Deserts = () => {
 
           <div className="ml-2 mt-4">
             <h3 className="text-xl font-bold text-pink-900">
-              Art Dessert
+              Вишьня
             </h3>
             <span className="text-[18px] font-bold text-gray-600">
              
@@ -89,7 +89,7 @@ const Deserts = () => {
 
           <div className="ml-2 mt-4">
             <h3 className="text-xl font-bold text-pink-900">
-              Art Dessert
+              Голубика
             </h3>
             <span className="text-[18px] font-bold text-gray-600">
              
@@ -99,7 +99,7 @@ const Deserts = () => {
             </p>
           </div>
 
-          <div className="mt-4 rounded-2xl bg-pink-100 p-4">
+          <div className="mt-4 rounded-2xl bg-pink-100 p-4.5 ">
             <h3 className="font-bold text-pink-900">Tarkibi</h3>
             <p className="mt-1 text-gray-700">
              Основа из чиза начинка из натуральной голубики покрытия из бельгийского шоколада
@@ -119,7 +119,7 @@ const Deserts = () => {
 
           <div className="ml-2 mt-4">
             <h3 className="text-xl font-bold text-pink-900">
-               Art Dessert
+               Манго
             </h3>
             <span className="text-[18px] font-bold text-gray-600">
               
@@ -149,7 +149,7 @@ const Deserts = () => {
 
           <div className="ml-2 mt-4">
             <h3 className="text-xl font-bold text-pink-900">
-              Art Dessert
+              Малина
             </h3>
             <span className="text-[18px] font-bold text-gray-600">
              
@@ -159,7 +159,7 @@ const Deserts = () => {
             </p>
           </div>
 
-          <div className="mt-4 rounded-2xl bg-pink-100 p-4">
+          <div className="mt-4 rounded-2xl bg-pink-100 p-6">
             <h3 className="font-bold text-pink-900">Tarkibi</h3>
             <p className="mt-1 text-gray-700">
              Основа из чиза начинка из малины покрытия из бельгийского шоколада
@@ -183,7 +183,7 @@ const Deserts = () => {
 
           <div className="ml-2 mt-4">
             <h3 className="text-xl font-bold text-pink-900">
-              Art Dessert
+            Кофе
             </h3>
             <span className="text-[18px] font-bold text-gray-600">
              
@@ -213,7 +213,7 @@ const Deserts = () => {
 
           <div className="ml-2 mt-4">
             <h3 className="text-xl font-bold text-pink-900">
-              Art Dessert
+              Фисташка
             </h3>
             <span className="text-[18px] font-bold text-gray-600">
              
@@ -243,7 +243,7 @@ const Deserts = () => {
 
           <div className="ml-2 mt-4">
             <h3 className="text-xl font-bold text-pink-900">
-             Art Dessert
+             Орех
             </h3>
             <span className="text-[18px] font-bold text-gray-600">
               
@@ -303,7 +303,7 @@ const Deserts = () => {
 
           <div className="ml-2 mt-4">
             <h3 className="text-xl font-bold text-pink-900">
-             Art Dessert
+             Попкорн
             </h3>
             <span className="text-[18px] font-bold text-gray-600">
               
@@ -331,7 +331,7 @@ const Deserts = () => {
 
           <div className="ml-2 mt-4">
             <h3 className="text-xl font-bold text-pink-900">
-               Art Dessert
+               Апельсин
             </h3>
             <span className="text-[18px] font-bold text-gray-600">
              
@@ -359,7 +359,7 @@ const Deserts = () => {
 
           <div className="ml-2 mt-4">
             <h3 className="text-xl font-bold text-pink-900">
-               Art Dessert
+               Песочное тесто
             </h3>
             <span className="text-[18px] font-bold text-gray-600">
              
@@ -369,7 +369,7 @@ const Deserts = () => {
             </p>
           </div>
 
-          <div className="mt-4 rounded-2xl bg-pink-100 p-4">
+          <div className="mt-4 rounded-2xl bg-pink-100 p-10">
             <h3 className="font-bold text-pink-900">Tarkibi</h3>
             <p className="mt-1 text-gray-700">
               Песочный тесто начинка безе и орех

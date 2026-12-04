@@ -57,7 +57,7 @@ const Home = () => {
             <img src={rasm2} alt="" className="h-full w-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:-translate-y-1" />
           </div>
           <div className='ml-4'>
-            <span className='text-[18px] text-black font-bold'>Art Dessert</span>
+            <span className='text-[18px] text-black font-bold'>Вишьня</span>
             <h3 className=" text-xl font-bold text-pink-900">55 000 сум</h3>
           </div>
 
@@ -72,7 +72,7 @@ const Home = () => {
             <img src={rasm3} alt="" className="h-full w-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:-translate-y-1" />
           </div>
           <div className='ml-4'>
-            <span className='text-[18px] text-black font-bold'>Art Dessert</span>
+            <span className='text-[18px] text-black font-bold'>Голубика</span>
             <h3 className=" text-xl font-bold text-pink-900">55 000 сум</h3>
           </div>
 
@@ -87,7 +87,7 @@ const Home = () => {
             <img src={rasm4} alt="" className="h-full w-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:-translate-y-1" />
           </div>
           <div className='ml-4'>
-            <span className='text-[18px] text-black font-bold'>Art Dessert</span>
+            <span className='text-[18px] text-black font-bold'>Манго</span>
             <h3 className=" text-xl font-bold text-pink-900">55 000 сум</h3>
           </div>
 
@@ -102,7 +102,7 @@ const Home = () => {
             <img src={rasm5} alt="" className="h-full w-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:-translate-y-1" />
           </div>
           <div className='ml-4'>
-            <span className='text-[18px] text-black font-bold'>Art Dessert</span>
+            <span className='text-[18px] text-black font-bold'>Малина</span>
             <h3 className=" text-xl font-bold text-pink-900">55 000 сум</h3>
           </div>
 
