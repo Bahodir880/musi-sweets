@@ -52,12 +52,11 @@ const Contact = () => {
               <select
                 className='w-full min-w-0 bg-[#44403c] px-4 py-3 sm:py-4 rounded-md outline-none text-white cursor-pointer focus:ring-2 focus:ring-gray-500'
               >
-                <option value=''>Mebel turini tanlang</option>
-                <option>Kreslo</option>
-                <option>Stol</option>
-                <option>Krovat</option>
-                <option>Shkaf</option>
-                <option>Buyurtma asosida</option>
+                <option>Shirinlik turini tanlang</option>
+                <option>To'rt</option>
+                <option>Art desert</option>
+                <option>Nabor</option>
+                
               </select>
             </div>
 

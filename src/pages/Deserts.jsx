@@ -70,7 +70,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
               Основа из нежнейшего чиза и из начинка из натуральной вишни покрытия из натурального Бельгийского шоколада
             </p>
@@ -100,7 +100,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-4.5 ">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
              Основа из чиза начинка из натуральной голубики покрытия из бельгийского шоколада
             </p>
@@ -130,7 +130,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
              Основа из чиза начинка из натуральной манго маракуя покрытия из Белгийского шоколада
             </p>
@@ -160,7 +160,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-6">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
              Основа из чиза начинка из малины покрытия из бельгийского шоколада
             </p>
@@ -194,7 +194,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
               Нежная чизкейк основа с милка кремом и изысканнм покрытием из бельгийского шоколада
             </p>
@@ -224,7 +224,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
               Нежная чиз основа с фисташковой начинкой и изысканном покрытием из бельгийского шоколада
             </p>
@@ -254,7 +254,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
               Нежная чиз основа ореховом кремом и изысканном покрытием из натурального бельгийского шоколада 
             </p>
@@ -285,7 +285,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
               Шоколадный бискивит Марожный крем сникерс,фруктовый начинка
             </p>
@@ -314,7 +314,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
              Основа из нежнейшего чиза и хрустящий начинка и изысканнм покрытием из натурального бельгийского шоколада
             </p>
@@ -342,7 +342,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
               Основа из нежнейшего чиза начинка из натурального мандарина покрытия из бельгийского шоколада
             </p>
@@ -370,7 +370,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-10">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
               Песочный тесто начинка безе и орех
             </p>
@@ -398,7 +398,7 @@ const Deserts = () => {
           </div>
 
           <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-            <h3 className="font-bold text-pink-900">Tarkibi</h3>
+            <h3 className="font-bold text-pink-900">Ретсепт</h3>
             <p className="mt-1 text-gray-700">
                Натуральный Белгийский шоколад Дубайский начинка 100% натуральная фисташковая паста весом 400 гр
             </p>

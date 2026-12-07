@@ -62,7 +62,7 @@ const Home = () => {
           </div>
 
           <div className='bg-pink-200 rounded-2xl p-4 mt-4'>
-            <h3>Tarkibi</h3>
+            <h3>Ретсепт</h3>
             <p>Основа из нежнейшего чиза и из начинка из натуральной вишни покрытия из натурального </p>
           </div>
         </div>
@@ -77,7 +77,7 @@ const Home = () => {
           </div>
 
           <div className='bg-pink-200 rounded-2xl p-4 mt-4'>
-            <h3>Tarkibi</h3>
+            <h3>Ретсепт</h3>
             <p>Основа из чиза начинка из натуральной голубики покрытия из бельгийского шоколада</p>
           </div>
         </div>
@@ -92,7 +92,7 @@ const Home = () => {
           </div>
 
           <div className='bg-pink-200 rounded-2xl p-4 mt-4'>
-            <h3>Tarkibi</h3>
+            <h3>Ретсепт</h3>
             <p>Основа из чиза начинка из натуральной манго маракуя покрытия из Белгийского шоколада</p>
           </div>
         </div>
@@ -107,7 +107,7 @@ const Home = () => {
           </div>
 
           <div className='bg-pink-200 rounded-2xl p-4 mt-4'>
-            <h3>Tarkibi</h3>
+            <h3>Ретсепт</h3>
             <p>Основа из чиза начинка из малины покрытия из бельгийского шоколада</p>
           </div>
           <div>
@@ -139,7 +139,7 @@ const Home = () => {
           </div>
 
           <div className='bg-pink-200 rounded-2xl p-4 mt-4'>
-            <h3>Tarkibi</h3>
+            <h3>Ретсепт</h3>
             <p>Марожный крем вкусная начинка дизайн на ваш вкус</p>
           </div>
         </div>
@@ -154,7 +154,7 @@ const Home = () => {
           </div>
 
           <div className='bg-pink-200 rounded-2xl p-4 mt-4'>
-            <h3>Tarkibi</h3>
+            <h3>Ретсепт</h3>
             <p>Марожный крем вкусная начинка дизайн на ваш вкус</p>
           </div>
         </div>
@@ -169,7 +169,7 @@ const Home = () => {
           </div>
 
           <div className='bg-pink-200 rounded-2xl p-4 mt-4'>
-            <h3>Tarkibi</h3>
+            <h3>Ретсепт</h3>
             <p>Марожный крем вкусная начинка дизайн на ваш вкус</p>
           </div>
         </div>
@@ -185,7 +185,7 @@ const Home = () => {
 
 
           <div className='bg-pink-200 rounded-2xl p-4 mt-4 '>
-            <h3>Tarkibi</h3>
+            <h3>Ретсепт</h3>
             <p>Марожный крем вкусная начинка дизайн на ваш вкус</p>
           </div>
 

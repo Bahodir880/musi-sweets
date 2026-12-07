@@ -19,19 +19,19 @@ const Cakes = () => {
 
         <div className="min-h-screen bg-[#fffaf8] px-4 py-10 md:px-10">
 
-            
-<div className='bg-pink-900 text-white p-4 sm:p-6 md:p-10 rounded-3xl flex flex-col md:flex-row gap-6 md:gap-8'>
-    <div className='w-full md:w-1/2 mt-4 md:mt-10 lg:mt-20'>
-      <p className='text-lg sm:text-2xl md:text-3xl lg:text-4xl'>
-        <p className='inline font-bold text-5xl'>Tort</p> — qandolatchilik mahsulotlarining eng mashhur va keng tarqalgan turlaridan biri hisoblanadi. U turli xil xamir, krem, meva, shokolad, yong‘oq va boshqa mahsulotlardan tayyorlanadi. Tortlar o‘zining mazali ta'mi, chiroyli ko‘rinishi, yumshoqligi va xushbo‘y hidi bilan ajralib turadi.
 
-        Tortlar qandolatchilik sanoatining muhim va keng tarqalgan mahsulotlaridan biridir. Ularni tayyorlashda xomashyoni to‘g‘ri tanlash, xamir va krem tayyorlash texnologiyasiga rioya qilish, pishirish, bezash hamda saqlash qoidalarini bilish zarur. Tortlar insonlarning turli bayram va marosimlariga o‘zgacha ko‘rk bag‘ishlaydi.
-      </p>
-    </div>
-    <div className='w-full md:w-1/2'>
-      <img className='rounded-2xl w-full h-64 sm:h-96 md:h-190 md:min-h-[450px] object-cover' src={rasm34} alt="" />
-    </div>
-</div>
+            <div className='bg-pink-900 text-white p-4 sm:p-6 md:p-10 rounded-3xl flex flex-col md:flex-row gap-6 md:gap-8'>
+                <div className='w-full md:w-1/2 mt-4 md:mt-10 lg:mt-20'>
+                    <p className='text-lg sm:text-2xl md:text-3xl lg:text-4xl'>
+                        <p className='inline font-bold text-5xl'>Tort</p> — qandolatchilik mahsulotlarining eng mashhur va keng tarqalgan turlaridan biri hisoblanadi. U turli xil xamir, krem, meva, shokolad, yong‘oq va boshqa mahsulotlardan tayyorlanadi. Tortlar o‘zining mazali ta'mi, chiroyli ko‘rinishi, yumshoqligi va xushbo‘y hidi bilan ajralib turadi.
+
+                        Tortlar qandolatchilik sanoatining muhim va keng tarqalgan mahsulotlaridan biridir. Ularni tayyorlashda xomashyoni to‘g‘ri tanlash, xamir va krem tayyorlash texnologiyasiga rioya qilish, pishirish, bezash hamda saqlash qoidalarini bilish zarur. Tortlar insonlarning turli bayram va marosimlariga o‘zgacha ko‘rk bag‘ishlaydi.
+                    </p>
+                </div>
+                <div className='w-full md:w-1/2'>
+                    <img className='rounded-2xl w-full h-64 sm:h-96 md:h-190 md:min-h-[450px] object-cover' src={rasm34} alt="" />
+                </div>
+            </div>
 
 
             <div className="mb-10 flex items-center gap-4">
@@ -61,7 +61,7 @@ const Cakes = () => {
                             Торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                        
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
                             200 000 сум
@@ -69,9 +69,9 @@ const Cakes = () => {
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                         Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -91,17 +91,17 @@ const Cakes = () => {
                             Торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
-                            60 000 сум
+                            400   000 сум
                         </p>
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
-                        <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
+                        <p className="mt-1 text-gray-700">  
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -118,10 +118,10 @@ const Cakes = () => {
 
                     <div className="ml-2 mt-4">
                         <h3 className="text-xl font-bold text-pink-900">
-                             Торт
+                            Торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
                             280 000 сум
@@ -129,9 +129,9 @@ const Cakes = () => {
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -151,7 +151,7 @@ const Cakes = () => {
                             Торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
                             350 000 сум
@@ -159,9 +159,9 @@ const Cakes = () => {
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -185,7 +185,7 @@ const Cakes = () => {
                             Бенто торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
                             100 000 сум
@@ -193,9 +193,9 @@ const Cakes = () => {
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -215,7 +215,7 @@ const Cakes = () => {
                             Бенто торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
                             100 000 сум
@@ -223,9 +223,9 @@ const Cakes = () => {
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -245,7 +245,7 @@ const Cakes = () => {
                             Торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
                             320 000 сум
@@ -253,9 +253,9 @@ const Cakes = () => {
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -275,17 +275,17 @@ const Cakes = () => {
                             Торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
-                           100 000 сум
+                            350 000 сум
                         </p>
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -304,7 +304,7 @@ const Cakes = () => {
                             Торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
                             110 000 сум
@@ -312,9 +312,9 @@ const Cakes = () => {
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -332,7 +332,7 @@ const Cakes = () => {
                             Торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
                             100 000 сум
@@ -340,9 +340,9 @@ const Cakes = () => {
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -357,20 +357,20 @@ const Cakes = () => {
 
                     <div className="ml-2 mt-4">
                         <h3 className="text-xl font-bold text-pink-900">
-                             Торт
+                            Торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
-                            200 000 сум 
+                            200 000 сум
                         </p>
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
@@ -388,7 +388,7 @@ const Cakes = () => {
                             Торт
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
-                           
+
                         </span>
                         <p className="text-2xl font-bold text-pink-900">
                             180 000 сум
@@ -396,9 +396,9 @@ const Cakes = () => {
                     </div>
 
                     <div className="mt-4 rounded-2xl bg-pink-100 p-4">
-                        <h3 className="font-bold text-pink-900">Tarkibi</h3>
+                        <h3 className="font-bold text-pink-900">Ретсепт</h3>
                         <p className="mt-1 text-gray-700">
-                           Марожный крем вкусная начинка дизайн на ваш вкус
+                            Марожный крем вкусная начинка дизайн на ваш вкус
                         </p>
                     </div>
                 </div>
