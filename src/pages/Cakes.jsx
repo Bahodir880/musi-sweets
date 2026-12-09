@@ -58,7 +58,7 @@ const Cakes = () => {
 
                     <div className="ml-2 mt-4">
                         <h3 className="text-xl font-bold text-pink-900">
-                            Торт
+                            Меренговый рулет
                         </h3>
                         <span className="text-[18px] font-bold text-gray-600">
 
